@@ -82,15 +82,16 @@
     left: calc(100% - var(--r));
   }
 
-  /* 1 also has a knob underneath, 3 one on top. */
+  /* 1 also has a knob on top, 3 one underneath. 1 has none underneath because
+     its picture stops at the bottom edge. */
   .piece-1 .knob-extra {
     display: block;
-    top: calc(100% - var(--r));
+    top: calc(0px - var(--r));
     left: calc(50% - var(--r));
   }
 
   .piece-3 .knob-main {
-    top: calc(0px - var(--r));
+    top: calc(100% - var(--r));
     left: calc(50% - var(--r));
   }
 }

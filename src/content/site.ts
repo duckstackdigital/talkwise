@@ -2,6 +2,7 @@
 import sienet from '@/assets/team-sienet-heyns.webp'
 import tsakane from '@/assets/team-tsakane-matieke.webp'
 import ulrike from '@/assets/team-ulrike-petrick.webp'
+import nompumelelo from '@/assets/team-nompumelelo-maake.webp'
 
 export const site = {
   name: 'TalkWise',
@@ -99,7 +100,7 @@ export const team = [
     focus: ['Practice owner', 'Speech & language', 'Audiology'],
     photo: sienet,
     backdrop: 'teal' as const,
-    bio: 'I am Sienet Heyns, Speech-language therapist and Audiologist and owner of the speech therapy practice. I finished my B. Communication Pathology degree Cum Laude at University of Pretoria in 1995. I have 26 years of experience in private practice. I am married to a wonderful husband and have 3 children aged 22, 21 and 17 years. I am a child of God and strive to make a difference in everything I do. I am passionate about my work, and really enjoy being a speech therapist (except for typing reports after hours!!)',
+    bio: 'I am Sienet Heyns, Speech-language therapist and Audiologist and owner of the speech therapy practice. I finished my B. Communication Pathology degree Cum Laude at University of Pretoria in 1995. I have 30 years of experience in private practice. I am married to a wonderful husband and have 3 children aged 26, 25 and 21 years. I am a child of God and strive to make a difference in everything I do. I am passionate about my work, and really enjoy being a speech therapist (except for typing reports after hours!!)',
   },
   {
     name: 'Tsakane Matieke',
@@ -107,7 +108,7 @@ export const team = [
     focus: ['Literacy', 'Stuttering', 'Paediatric dysphagia'],
     photo: tsakane,
     backdrop: 'blush' as const,
-    bio: 'Tsakane Matieke is a speech therapist and audiologist who qualified at the University of the Witwatersrand in 2019. She is also doing her Masters in Audiology at Wits. She has 2 years of experience and loves literacy, stuttering, and paediatric dysphagia. She can assist in therapy in the following languages: English, Setswana, Sesotho, SASL, Xitsonga and Sepedi. Her motto in life is: Do the best you can, and leave the rest to God!',
+    bio: 'Tsakane Matieke is a speech therapist and audiologist who qualified at the University of the Witwatersrand in 2019. She is also doing her Masters in Audiology at Wits. She has 6 years of experience and loves literacy, stuttering, and paediatric dysphagia. She can assist in therapy in the following languages: English, Setswana, Sesotho, SASL, Xitsonga and Sepedi. Her motto in life is: Do the best you can, and leave the rest to God!',
   },
   {
     name: 'Ulrike Petrick',
@@ -116,6 +117,12 @@ export const team = [
     photo: ulrike,
     backdrop: 'pink' as const,
     bio: 'Ulrike Petrick is a speech therapist and audiologist from University of the Witwatersrand. She graduated in 2018 and completed her community service at Mafikeng Hospital. She has a specific interest in neurodevelopmental cases, especially Autism and adult neuro. She has completed two additional diplomas in Autism Awareness and has done numerous courses to ensure up-to-date service provision and holistic treatment. We are privileged to have her as part of the team. Her motto in life: Whatever you do make sure you do it with absolute intent and always focus on being productive instead of busy.',
+  },
+  {
+    name: 'Nompumelelo Maake',
+    role: 'Speech therapist and audiologist',
+    photo: nompumelelo,
+    backdrop: 'mint' as const,
   },
 ]
 
