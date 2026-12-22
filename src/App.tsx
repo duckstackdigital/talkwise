@@ -1,3 +1,4 @@
+import { MotionConfig } from 'motion/react'
 import { About } from '@/components/sections/about'
 import { Contact } from '@/components/sections/contact'
 import { Hero } from '@/components/sections/hero'
@@ -10,18 +11,20 @@ import { SiteHeader } from '@/components/site-header'
 
 export default function App() {
   return (
-    <div id="top">
-      <SiteHeader />
-      <main>
-        <Hero />
-        <Intro />
-        <About />
-        <Services />
-        <Team />
-        <Testimonials />
-        <Contact />
-      </main>
-      <SiteFooter />
-    </div>
+    <MotionConfig reducedMotion="user">
+      <div id="top">
+        <SiteHeader />
+        <main>
+          <Hero />
+          <Intro />
+          <About />
+          <Services />
+          <Team />
+          <Testimonials />
+          <Contact />
+        </main>
+        <SiteFooter />
+      </div>
+    </MotionConfig>
   )
 }
