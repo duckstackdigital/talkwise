@@ -110,20 +110,4 @@
   section[id] {
     scroll-margin-top: 5.5rem;
   }
-  /* A gentle rise as content scrolls in, where the browser supports it. */
-  @media (prefers-reduced-motion: no-preference) {
-    @supports (animation-timeline: view()) {
-      .reveal {
-        animation: reveal linear both;
-        animation-timeline: view();
-        animation-range: entry 0% entry 12rem;
-      }
-    }
-  }
-  @keyframes reveal {
-    from {
-      opacity: 0;
-      translate: 0 1.5rem;
-    }
-  }
 }
