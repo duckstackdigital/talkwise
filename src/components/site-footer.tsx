@@ -1,20 +1,22 @@
-import logo from '@/assets/logo.webp'
-import { site } from '@/content/site'
-import { navLinks } from '@/lib/links'
-
 const year = new Date().getFullYear()
 
 export function SiteFooter() {
   return (
-    <footer className="bg-ink px-5 py-12 text-center text-sm text-white">
-      <img src={logo} alt="" className="mx-auto size-14 rounded-full bg-white p-1.5" />
-      <p className="mt-3 font-bold italic">{site.motto}</p>
-      <nav aria-label="Footer" className="mt-5 flex flex-wrap justify-center gap-6 font-semibold">
-        {navLinks.map((link) => (
-          <a key={link.href} href={link.href} className="hover:underline">{link.label}</a>
-        ))}
-      </nav>
-      <p className="mt-5 text-white/70">© {year} {site.practice}</p>
+    <footer className="bg-white px-5 py-5 text-sm text-muted-foreground sm:px-10">
+      <div className="mx-auto flex max-w-site flex-col items-center gap-1 text-center text-balance md:flex-row md:justify-between md:text-left">
+        <p>© {year} Sienet Heyns Speech and Language Therapists</p>
+        <p>
+          Website by{' '}
+          <a
+            href="https://duckstack.co.za"
+            target="_blank"
+            rel="noreferrer"
+            className="font-bold text-ink underline decoration-pink decoration-2 underline-offset-4"
+          >
+            DuckStack (Pty) Ltd
+          </a>
+        </p>
+      </div>
     </footer>
   )
 }

@@ -1,8 +1,8 @@
-import { MenuIcon } from 'lucide-react'
+import { MenuIcon, XIcon } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import logo from '@/assets/logo.webp'
 import { Button, buttonVariants } from '@/components/ui/button'
-import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from '@/components/ui/sheet'
+import { Sheet, SheetClose, SheetContent, SheetTitle, SheetTrigger } from '@/components/ui/sheet'
 import { site } from '@/content/site'
 import { navLinks } from '@/lib/links'
 import { cn } from '@/lib/utils'
@@ -70,11 +70,17 @@ export function SiteHeader() {
             <MenuIcon className="size-6" />
             <span className="sr-only">Open menu</span>
           </SheetTrigger>
-          <SheetContent>
-            <SheetHeader>
-              <SheetTitle>{site.name}</SheetTitle>
-            </SheetHeader>
-            <nav aria-label="Mobile" className="flex flex-col gap-1 px-4 text-lg font-semibold">
+          <SheetContent showCloseButton={false}>
+            {/* Sits exactly over the menu button, which moves in when the header becomes a pill. */}
+            <SheetClose
+              render={<Button variant="ghost" size="icon" className={cn('absolute top-5 size-11 rounded-full', scrolled ? 'right-8 sm:right-13' : 'right-5 sm:right-10')} />}
+            >
+              <XIcon className="size-6" />
+              <span className="sr-only">Close menu</span>
+            </SheetClose>
+            {/* The dialog still needs a name for screen readers. */}
+            <SheetTitle className="sr-only">Menu</SheetTitle>
+            <nav aria-label="Mobile" className="flex flex-col gap-1 px-4 pt-20 text-lg font-semibold">
               {[...navLinks, { href: '#contact', label: 'Get in touch' }].map((link) => (
                 <a key={link.href} href={link.href} onClick={() => setOpen(false)} className="rounded-lg px-3 py-3 hover:bg-petal">
                   {link.label}
