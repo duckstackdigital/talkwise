@@ -49,7 +49,7 @@ export function SiteHeader() {
           {site.name}
         </a>
 
-        <nav aria-label="Main" className="hidden items-center gap-8 text-sm font-semibold md:flex">
+        <nav aria-label="Main" className="hidden items-center gap-5 text-sm lg:gap-8 font-semibold md:flex">
           {navLinks.map((link) => (
             <a
               key={link.href}

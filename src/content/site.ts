@@ -138,3 +138,14 @@ export const testimonials = [
     quote: "Passion, compassion, dedication and a steadfast confidence are words that come to mind when I think of Sienet Heyns. My wife and I had the privilege to meet Sienet in 2008 at her practice in Pretoria North where we really saw the embodiment of the afore-mentioned words through our son's therapy journey. In this journey we connected with Sienet and found a person with such a caring heart and a kind and faithful spirit that comforted us in the trying times coming to grips with our son's disability. I remember the day we sat in Sienet's office when she conveyed the fact that her evaluation of our son indicated that he is most probably on the Autism Spectrum. This moment is etched in my mind but not for the less than desirable outcome of an evaluation but for the pure compassion that we found in Sienet's words and actions but even more in the comfort in the words of hope and faith that followed over the therapy period. Our son's therapy with Sienet as Speech Therapist and a Occupational Therapist from the same practice was the highlight of my son's week and we saw him being transformed from a very troubled boy into a young person who found joy and confidence. It is clear as day that Sienet played an immense role in this transformation and it is a privilege to know that this dedication, passion, compassion and steadfast faith is still the essence of who Sienet is. I am assured that we were not the only family who have had this life changing encounter with Sienet and I believe there will be many to come.",
   },
 ]
+
+// Both offices keep the same hours.
+export const hours = { label: 'Monday to Friday, 09:00 – 17:00', days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '09:00', closes: '17:00' }
+
+export const offices = [
+  { id: 'pretoria-north', name: 'Pretoria North', street: '437 Brits Rd', suburb: 'Pretoria North', city: 'Pretoria', postalCode: '0116' },
+  { id: 'wonderboom', name: 'Wonderboom', street: '183 Marija Street', suburb: 'Wonderboom', city: 'Pretoria', postalCode: '0182' },
+]
+
+export const mapsUrl = (office: (typeof offices)[number]) =>
+  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${office.street}, ${office.suburb}, ${office.city}, ${office.postalCode}`)}`

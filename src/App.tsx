@@ -2,6 +2,7 @@ import { MotionConfig } from 'motion/react'
 import { About } from '@/components/sections/about'
 import { Contact } from '@/components/sections/contact'
 import { Hero } from '@/components/sections/hero'
+import { Offices } from '@/components/sections/offices'
 import { Intro } from '@/components/sections/intro'
 import { Services } from '@/components/sections/services'
 import { Team } from '@/components/sections/team'
@@ -21,6 +22,7 @@ export default function App() {
           <Services />
           <Team />
           <Testimonials />
+          <Offices />
           <Contact />
         </main>
         <SiteFooter />

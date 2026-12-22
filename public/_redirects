@@ -1,0 +1,9 @@
+# Pages of the old site, which search engines still know about.
+/about /#about 301
+/about.html /#about 301
+/services /#services 301
+/services.html /#services 301
+/team /#team 301
+/team.html /#team 301
+/contact /#contact 301
+/contact.html /#contact 301
